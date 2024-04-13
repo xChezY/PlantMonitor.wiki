@@ -1,3 +1,10 @@
+Folgende Sachen müssen instaliert werden: 
+- Visual Studio Code
+- Github 
+- Composer
+- php 
+
+
 Visuel studio Code geöffnet
 - Dateien Tab oben Links in VS auswählen
 - Dann auf Repository Klonen drücken
