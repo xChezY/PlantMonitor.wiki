@@ -1,10 +1,9 @@
-Folgende Sachen müssen instaliert werden: 
-- Visual Studio Code
-- Composer
-- php 
+Folgende Sachen müssen instaliert werden (für Windows): 
+- Visual Studio Code https://code.visualstudio.com/
+- PHP https://www.youtube.com/watch?v=n04w2SzGr_U
+- Composer https://getcomposer.org/Composer-Setup.exe 
 
 in vs code sich bei github anmelden
-
 Visuel studio Code geöffnet
 - Dateien Tab oben Links in VS auswählen
 - Dann auf Repository Klonen drücken
@@ -14,7 +13,7 @@ Visuel studio Code geöffnet
 - php -S localhost:8000 im Terminal eingeben um Server zu erstellen und website im Browser zu öffnen
 - <?php COMMAND ?>
 - Variable initialisieren: $NAME = WERT;
-- speichern (command s)
+- speichern (cmd+s für Mac, strg+s für Windows)
 - ausführen
 - if else einfügen und speichern (Rudolf über 18 = adult sonst child)  
 - aus Hello World echo einen Titel machen 
