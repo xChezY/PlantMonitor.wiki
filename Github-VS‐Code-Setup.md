@@ -1,9 +1,9 @@
 Folgende Sachen müssen instaliert werden: 
 - Visual Studio Code
-- Github 
 - Composer
 - php 
 
+in vs code sich bei github anmelden
 
 Visuel studio Code geöffnet
 - Dateien Tab oben Links in VS auswählen
