@@ -1,7 +1,8 @@
 Folgende Sachen müssen instaliert werden (für Windows): 
 - Visual Studio Code https://code.visualstudio.com/
 - PHP https://www.youtube.com/watch?v=n04w2SzGr_U
-- Composer https://getcomposer.org/Composer-Setup.exe 
+- Composer https://getcomposer.org/Composer-Setup.exe
+- .env Datei befindet sich im NextCloud Ordner
 
 in vs code sich bei github anmelden
 Visuel studio Code geöffnet
